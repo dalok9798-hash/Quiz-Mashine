@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+  <!-- Start Screen -->
+  <div id="start-screen" class="card active">
+    <h1>Ultimate Quiz Challenge</h1>
+    <p>Test your brain with amazing quizzes.</p>
+
+    <select id="category">
+      <option value="general">General Knowledge</option>
+      <option value="coding">Coding</option>
+      <option value="science">Science</option>
+    </select>
+
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <button id="start-btn">Start Quiz</button>
+  </div>
+
+  <!-- Quiz Screen -->
+  <div id="quiz-screen" class="card hidden">
+
+    <div class="top-bar">
+      <div id="timer">30</div>
+      <div id="score">Score: 0</div>
+    </div>
+
+    <div class="progress-container">
+      <div id="progress"></div>
+    </div>
+
+    <h2 id="question">Question Here</h2>
+
+    <div id="answers"></div>
+
+    <button id="next-btn">Next Question</button>
+  </div>
+
+  <!-- Result Screen -->
+  <div id="result-screen" class="card hidden">
+    <h1>Quiz Completed 🎉</h1>
+    <h2 id="final-score"></h2>
+
+    <div id="leaderboard"></div>
+
+    <button onclick="restartQuiz()">Play Again</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

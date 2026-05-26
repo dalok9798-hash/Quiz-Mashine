@@ -1,0 +1,68 @@
+* {
+
+.progress-container {
+  width: 100%;
+  height: 12px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+#progress {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg,#06b6d4,#8b5cf6);
+}
+
+.answer-btn {
+  width: 100%;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 15px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.answer-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.correct {
+  background: #16a34a !important;
+}
+
+.wrong {
+  background: #dc2626 !important;
+}
+
+#leaderboard {
+  margin-top: 20px;
+  text-align: left;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:768px) {
+  .card {
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+}
